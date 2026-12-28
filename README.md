@@ -3,6 +3,10 @@
 **DOM-aware, self-healing product walkthroughs in the browser.** No native app, no server,
 no account.
 
+![A walkthrough running on the demo settings page: the synthetic cursor points at the spotlighted Save changes button](docs/images/screenshot.png)
+
+*The integration demo in `apps/demo`, partway through a live walkthrough.*
+
 An author records a click-through of any web app with the DOLLY Chrome extension. Viewers can
 then **watch it as a video with a rendered cursor**, *or* press play and have the walkthrough
 **performed live in their own browser** — the synthetic cursor moves to each element, spotlights
